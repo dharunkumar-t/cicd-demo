@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharun Kumar T | Software Engineer</title>
+
+<style>
+    :root {
+        --glass-bg: rgba(255, 255, 255, 0.08);
+        --glass-border: rgba(255, 255, 255, 0.18);
+        --text-light: #e5e7eb;
+        --text-strong: #ffffff;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: radial-gradient(circle at bottom,
+            #001122 0%,
+            #051e3e 20%,
+            #05367c 45%,
+            #3b0ca3 70%,
+            #90009c 100%);
+        color: var(--text-light);
+        overflow-x: hidden;
+    }
+
+    /* CENTER HERO */
+    .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+    }
+
+    /* NAME */
+    h1 {
+        font-size: 3.5rem;
+        margin: 0;
+        font-weight: 700;
+        color: var(--text-strong);
+        letter-spacing: 1px;
+        text-shadow: 0 0 14px rgba(255,255,255,0.25);
+        animation: fadeDown 1s ease;
+    }
+
+    /* SUBTITLE LINE — GLASS, NOT BLOCKING COLORS */
+    .tagline {
+        margin-top: 16px;
+        padding: 10px 25px;
+        border-radius: 12px;
+        backdrop-filter: blur(12px);
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        display: inline-block;
+        color: #dbeafe;
+        font-size: 1.1rem;
+        font-weight: 500;
+        animation: fadeDown 1.3s ease;
+    }
+
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-25px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* BIO CARD */
+    .about-box {
+        margin-top: 50px;
+        max-width: 800px;
+        padding: 35px 40px;
+        border-radius: 18px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(14px);
+        border: 1px solid var(--glass-border);
+        box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        line-height: 1.7;
+        font-size: 1.12rem;
+        animation: fadeUp 1.2s ease;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>Dharun Kumar T</h1>
+
+    <div class="tagline">
+        Software Engineer • Builder • Problem Solver
+    </div>
+
+    <div class="about-box">
+        Hello, I'm <strong style="color:white;">Dharun Kumar T</strong>, a dedicated software engineer
+        who believes that technology becomes meaningful only when it feels effortless for the people
+        who use it. I enjoy creating digital experiences that are smooth, expressive and engineered
+        with intention.
+        <br><br>
+        My passion lies in building systems that stay reliable under pressure, interfaces that feel
+        alive, and codebases that age gracefully. I approach every project with a mix of engineering
+        discipline and creative curiosity, always asking how things can be made cleaner, faster and
+        more human.
+        <br><br>
+        I’m constantly learning, experimenting and refining, driven by the belief that great software
+        is crafted, not just written.
+    </div>
+</div>
+
+</body>
+</html>
